@@ -21,23 +21,23 @@
         "weather",
         "custom_data"
     ],
-    "time": "2026-07-22",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^8.1",
-        "horde/core": "^3 || dev-FRAMEWORK_6_0",
-        "horde/date": "^3 || dev-FRAMEWORK_6_0",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
-        "horde/url": "^3 || dev-FRAMEWORK_6_0",
-        "horde/util": "^3 || dev-FRAMEWORK_6_0",
+        "horde/core": "^3",
+        "horde/date": "^3",
+        "horde/exception": "^3",
+        "horde/url": "^3",
+        "horde/util": "^3",
         "psr/log": "^1 || ^2 || ^3",
         "ext-gettext": "*"
     },
     "require-dev": {},
     "suggest": {
-        "horde/service_facebook": "^3 || dev-FRAMEWORK_6_0",
-        "horde/service_weather": "^3 || dev-FRAMEWORK_6_0"
+        "horde/service_facebook": "^3",
+        "horde/service_weather": "^3"
     },
     "autoload": {
         "psr-0": {
@@ -55,7 +55,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "3.x-dev"
+            "dev-FRAMEWORK_6_1": "3.x-dev"
         }
     }
 }
